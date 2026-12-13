@@ -8,10 +8,12 @@ export const skills = [
   { name: "Express.js", category: "Backend" },
   { name: "PHP", category: "Backend" },
   { name: "Kotlin", category: "Mobile" },
+  { name: "Flutter", category: "Mobile" },
   { name: "MongoDB", category: "Database" },
   { name: "MySQL", category: "Database" },
   { name: "PostgreSQL", category: "Database" },
   { name: "Microsoft SQL Server", category: "Database" },
+  { name: "Firebase", category: "Database" },
   { name: "REST APIs", category: "Other" },
   { name: "Git", category: "Other" },
   { name: "GitHub", category: "Other" },
@@ -44,6 +46,15 @@ export const projects = [
     category: "Full Stack",
     color: "#F9A8D4",
     repo: "https://github.com/Keshaini/MEDITRACK",
+  },
+  {
+    title: "PetBridge",
+    description:
+      "Mobile app for reporting lost and found pets and stray animals, helping reunite pets with their owners. Built as a group project with a team of 4.",
+    stack: ["Flutter", "Dart", "Firebase"],
+    category: "Mobile",
+    color: "#FDBA74",
+    repo: "https://github.com/Keshaini/petbridge_app",
   },
   {
     title: "WellMe",
